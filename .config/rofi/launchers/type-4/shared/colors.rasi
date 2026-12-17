@@ -1,0 +1,5 @@
+/**
+ * Catppuccin Mocha
+ **/
+
+@import "~/.config/rofi/colors/catppuccin.rasi"
